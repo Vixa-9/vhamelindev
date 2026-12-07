@@ -820,3 +820,7 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -.02em; font-weight: 600; }
   .project--stacked .project__body { grid-template-columns: 1fr; }
   .project--stacked .points { grid-column: 1; grid-row: auto; margin: 18px 0 0; }
 }
+
+/* Worduel : captures centrées (le jeu est au milieu de l'écran) */
+.gallery--word { background: #070e1c; }
+.gallery--word .gallery__track img { object-fit: cover; object-position: center; }
